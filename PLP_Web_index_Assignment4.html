@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layout </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <h1>Responsive CSS Layout</h1>
+    <nav class="navbar">
+        <ul>
+            <li><a href="#section1">Home</a></li>
+            <li><a href="#section2">About</a></li>
+            <li><a href="#section3">Services</a></li>
+            <li><a href="#section4">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="main-content">
+
+    <section id="section1" class="hero">
+        <h2>Welcome to Our Site</h2>
+        <p>This layout demonstrates Flexbox, Grid, and responsive design with media queries.</p>
+    </section>
+
+    <section id="section2" class="grid-section">
+        <h2>Our Features</h2>
+        <div class="grid-container">
+            <div class="grid-item">Feature 1</div>
+            <div class="grid-item">Feature 2</div>
+            <div class="grid-item">Feature 3</div>
+            <div class="grid-item">Feature 4</div>
+        </div>
+    </section>
+
+    <section id="section3" class="flex-section">
+        <h2>Our Team</h2>
+        <div class="flex-container">
+            <div class="flex-item">Member 1</div>
+            <div class="flex-item">Member 2</div>
+            <div class="flex-item">Member 3</div>
+        </div>
+    </section>
+
+    <section id="section4" class="contact-section">
+        <h2>Contact Us</h2>
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Fasil Kassahun" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="fasilkassahun2127@gmail.com" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" placeholder="Hello PLP Academy" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <p>&copy; 2025 Responsive Layout All rights reserved.</p>
+</footer>
+
+</body>
+</html>
